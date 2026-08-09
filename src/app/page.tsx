@@ -49,7 +49,7 @@ export default function Home() {
   return (
     <div className={styles.page}>
       <main className={styles.main}>
-        <h1>사용자 정보 조회 데모</h1>
+        <h1>사용자 정보 조회</h1>
 
         <button
           className={styles.button}
